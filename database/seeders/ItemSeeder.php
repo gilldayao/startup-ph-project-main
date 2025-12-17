@@ -1,0 +1,301 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Category;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\App;
+
+class ItemSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        // Retrieve categories from the database
+        $categories = Category::pluck('id', 'name');
+
+        // Seeding items
+        \App\Models\Item::factory()->createMany([
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'name' => 'Haircut - Marita',
+                'status' => 'active',
+                'price' => '400',
+                'description' => 'Classic haircut performed by our experienced stylists.',
+                'image' => 'images/services/Haircut-Marita.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'name' => 'Haircut - Michelle',
+                'status' => 'active',
+
+                'price' => '350',
+                'description' => 'Classic haircut performed by our experienced stylists.',
+                'image' => 'images/services/Haircut-Michelle.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'name' => 'Haircut - Toffer',
+                'status' => 'active',
+                'price' => '250',
+                'description' => 'Classic haircut performed by our experienced stylists.',
+                'image' => 'images/services/Haircut-Toffer.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'name' => 'Hair Highlights',
+                'status' => 'active',
+                'price' => '2500',
+                'description' => 'Add dimension to your hair with highlights tailored to your style.',
+                'image' => 'images/services/HairHighlights.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'status' => 'active',
+                'name' => 'Hair Color',
+                'price' => '2000',
+                'description' => 'Transform your look with our professional hair coloring services.',
+                'image' => 'images/services/Color.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Permanent Hair Perming',
+                'status' => 'active',
+                'price' => '2500',
+                'description' => 'Achieve long-lasting curls with our permanent hair perming treatment.',
+                'image' => 'images/services/PermanentHairPerming.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Hair Rebonding',
+                'status' => 'active',
+                'price' => '3500',
+                'description' => 'Get sleek, straight hair with our hair rebonding service.',
+                'image' => 'images/services/HairRebonding.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Hair Relax',
+                'status' => 'active',
+                'price' => '2500',
+                'description' => 'Relax and soften your hair texture with our hair relaxing treatment.',
+                'image' => 'images/services/HairRelax.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Ordinary Hot Oil Treatment',
+                'status' => 'active',
+                'price' => '1000',
+                'description' => 'Nourish and hydrate your hair with our hot oil treatment.',
+                'image' => 'images/services/OrdinaryHotOilTreatment.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Hair Spa Argan',
+                'status' => 'active',
+                'price' => '1200',
+                'description' => 'Revitalize your hair with our argan oil-infused hair spa treatment.',
+                'image' => 'images/services/HairSpaArgan.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Japan Milbon Scalp Treatment',
+                'status' => 'active',
+                'price' => '1500',
+                'description' => 'Soothe and nourish your scalp with our Japanese Milbon treatment.',
+                'image' => 'images/services/JapanMilbonScalpTreatment.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Japan Milbon Treatment with Home Care',
+                'status' => 'active',
+                'price' => '2000',
+                'description' => 'Restore hair health with our Japanese Milbon treatment and home care products.',
+                'image' => 'images/services/JapanMilbonTreatmentHomeCare.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Deep Repair Hair Mask with Nano Machine',
+                'status' => 'active',
+                'price' => '2000',
+                'description' => 'Repair and strengthen damaged hair with our deep repair masque treatment.',
+                'image' => 'images/services/DeepRepairHairMaskNanoMachine.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Scalp Treatment Regular',
+                'status' => 'active',
+                'price' => '1000',
+                'description' => 'Maintain scalp health and prevent dandruff with our regular scalp treatment.',
+                'image' => 'images/services/ScalpTreatmentRegular.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Scalp Refresh Mask with Nano Machine',
+                'status' => 'active',
+                'price' => '1500',
+                'description' => 'Revitalize your scalp with our refreshing mask treatment using nano machine technology.',
+                'image' => 'images/services/ScalpRefreshMaskNanoMachine.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Keratin Yogi Care',
+                'status' => 'active',
+                'price' => '2000',
+                'description' => 'Rejuvenate your hair with our keratin-infused treatment for smooth and shiny locks.',
+                'image' => 'images/services/KeratinYogiCare.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Treatment'),
+                'subcategory' => 'service',
+                'name' => 'Keratin Treatment Argila',
+                'status' => 'active',
+                'price' => '3500',
+                'description' => 'Transform frizzy hair into smooth, manageable locks with our Argila keratin treatment.',
+                'image' => 'images/services/KeratinTreatmentArgila.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'name' => 'Hair & Makeup',
+                'status' => 'active',
+                'price' => '1500',
+                'description' => 'Complete hair styling and makeup service for any occasion.',
+                'image' => 'images/services/HairAndMakeup.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'name' => 'Plain Blowdry',
+                'status' => 'active',
+                'price' => '350',
+                'description' => 'Professional blowout to add volume and smoothness to your hair.',
+                'image' => 'images/services/PlainBlowdry.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Hair Styling'),
+                'subcategory' => 'service',
+                'name' => 'Hairdo',
+                'status' => 'active',
+                'price' => '600',
+                'description' => 'Elegant hair updo for special events or casual occasions.',
+                'image' => 'images/services/Hairdo.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Nail Care'),
+                'subcategory' => 'service',
+                'name' => 'Manicure Cleaning',
+                'status' => 'active',
+                'price' => '225',
+                'description' => 'Basic manicure service to clean and shape your nails.',
+                'image' => 'images/services/ManicureCleaning.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Nail Care'),
+                'subcategory' => 'service',
+                'name' => 'Manicure Cleaning with Polish',
+                'status' => 'active',
+                'price' => '250',
+                'description' => 'Manicure service with nail polish application for a polished look.',
+                'image' => 'images/services/ManicureCleaningwithPolish.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Nail Care'),
+                'subcategory' => 'service',
+                'name' => 'Pedicure Cleaning',
+                'status' => 'active',
+                'price' => '225',
+                'description' => 'Refreshing pedicure treatment to clean and care for your feet.',
+                'image' => 'images/services/PedicureCleaning.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Nail Care'),
+                'subcategory' => 'service',
+                'name' => 'Pedicure Cleaning with Polish',
+                'status' => 'active',
+                'price' => '250',
+                'description' => 'Pedicure service including nail polish application for beautiful toes.',
+                'image' => 'images/services/PedicureCleaningwithPolish.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Foot Care'),
+                'subcategory' => 'service',
+                'name' => 'Footspa',
+                'status' => 'active',
+                'price' => '350',
+                'description' => 'Relax and rejuvenate your feet with our luxurious foot spa treatment.',
+                'image' => 'images/services/Footspa.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Foot Care'),
+                'subcategory' => 'service',
+                'name' => 'Footspa with Pedicure',
+                'status' => 'active',
+                'price' => '450',
+                'description' => 'Indulge in a foot spa session followed by a professional pedicure for ultimate pampering.',
+                'image' => 'images/services/FootspaWithPedicure.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Foot Care'),
+                'subcategory' => 'service',
+                'name' => 'Footspa with Manicure and Pedicure',
+                'status' => 'active',
+                'price' => '600',
+                'description' => 'Treat yourself to a comprehensive spa experience with foot spa, manicure, and pedicure.',
+                'image' => 'images/services/FootspaWithManicureAndPedicure.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Foot Care'),
+                'subcategory' => 'service',
+                'name' => 'Foot Massage 30 mins',
+                'status' => 'active',
+                'price' => '150',
+                'description' => 'Relaxing foot massage to relieve tension and promote circulation.',
+                'image' => 'images/services/FootMassage.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Massage'),
+                'subcategory' => 'service',
+                'name' => 'Back Massage 30 mins',
+                'status' => 'active',
+                'price' => '150',
+                'description' => 'Soothing massage focused on the back to alleviate muscle tension and stress.',
+                'image' => 'images/services/BackMassage.jpg',
+            ],
+            [
+                'category_id' => $categories->get('Eyebrows'),
+                'subcategory' => 'service',
+                'name' => 'Eyebrow Threading',
+                'status' => 'active',
+                'price' => '150',
+                'description' => 'Precise eyebrow shaping using the traditional threading technique.',
+                'image' => 'images/services/EyebrowThreading.jpg',
+            ],
+        ]);
+
+        if (App::environment('local')) {
+            \App\Models\Item::factory(5)->create([
+                'deleted_at' => now(),
+                'archived_reason' => fake()->sentence(),
+            ]);
+        }
+    }
+}

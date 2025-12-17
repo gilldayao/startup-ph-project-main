@@ -1,0 +1,26 @@
+{
+  "typescript.tsdk": "node_modules\\typescript\\lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "intelephense.format.enable": true,
+  "intelephense.format.braces": "k&r",
+  "[php]": {
+    "editor.defaultFormatter": "open-southeners.laravel-pint"
+  },
+  "[blade.php]": {
+    "editor.defaultFormatter": "shufo.vscode-blade-formatter"
+  },
+  "[css, js, jsx, ts, tsx]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "bladeFormatter.format.indentSize": 2,
+  "editor.formatOnSave": true,
+  "laravel-pint.enable": true,
+  "laravel-pint.enableDebugLogs": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always",
+    "source.fixAll": "always"
+  }
+}

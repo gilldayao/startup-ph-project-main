@@ -1,0 +1,11 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Clear cache
+php artisan optimize:clear
+
+# Run ESLint and Prettier
+npx lint-staged
+
+# Set the config:cache
+php artisan optimize

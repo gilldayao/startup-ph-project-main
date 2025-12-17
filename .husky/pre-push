@@ -1,0 +1,17 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Clear config cache
+php artisan optimize:clear
+
+# Run PHPUnit
+php artisan test
+
+# Run seeders again
+php artisan migrate:fresh --seed
+
+# Run the frontend build
+npm run build
+
+# Set the config:cache
+php artisan optimize

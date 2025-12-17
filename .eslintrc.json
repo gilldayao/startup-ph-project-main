@@ -1,0 +1,108 @@
+{
+  "root": true,
+  "parser": "@typescript-eslint/parser",
+  "settings": {
+    "react": {
+      "version": "detect"
+    }
+  },
+  "env": {
+    "node": true,
+    "browser": true,
+    "es6": true,
+    "commonjs": true
+  },
+  "extends": [
+    "plugin:tailwindcss/recommended",
+    "airbnb",
+    "airbnb-typescript",
+    "plugin:@typescript-eslint/recommended",
+    "plugin:jsx-a11y/recommended",
+    "plugin:react-hooks/recommended",
+    "plugin:react/recommended",
+    "plugin:prettier/recommended"
+  ],
+  "parserOptions": {
+    "ecmaFeatures": {
+      "jsx": true
+    },
+    "ecmaVersion": 2020,
+    "requireConfigFile": false,
+    "babelOptions": {
+      "presets": ["@babel/preset-react"]
+    },
+    "project": "./tsconfig.json"
+  },
+  "plugins": ["react", "@typescript-eslint", "@next/eslint-plugin-next", "prettier"],
+  "rules": {
+    "@typescript-eslint/no-explicit-any": 0,
+    // "import/no-extraneous-dependencies": ["error", { "devDependencies": true }],
+    "react-hooks/exhaustive-deps": 0,
+    "import/prefer-default-export": 0,
+    "import/order": [
+      "error",
+      {
+        "newlines-between": "always",
+        "groups": [["builtin", "external"], "internal", ["sibling", "parent"], "index"],
+        "alphabetize": {
+          "order": "asc",
+          "caseInsensitive": true
+        },
+        "pathGroups": [
+          {
+            "pattern": "react",
+            "group": "external",
+            "position": "before"
+          },
+          {
+            "pattern": "@mwell-healthhub/**",
+            "group": "external",
+            "position": "after"
+          }
+        ],
+        "pathGroupsExcludedImportTypes": ["react"]
+      }
+    ],
+    "import/extensions": [
+      "error",
+      "ignorePackages",
+      {
+        "": "never",
+        "js": "never",
+        "jsx": "never",
+        "ts": "never",
+        "tsx": "never",
+        "mjs": "never"
+      }
+    ],
+    "no-console": 0,
+    "no-nested-ternary": 0,
+    "no-underscore-dangle": 0,
+    "no-unused-expressions": ["error", { "allowTernary": true }],
+    "camelcase": 0,
+    "react/self-closing-comp": 1,
+    "react/jsx-filename-extension": [1, { "extensions": [".tsx"] }],
+    "react/prop-types": 0,
+    "react/destructuring-assignment": 0,
+    "react/jsx-no-comment-textnodes": 0,
+    "react/jsx-props-no-spreading": 0,
+    "react/no-array-index-key": 0,
+    "react/no-unescaped-entities": 0,
+    "react/require-default-props": 0,
+    "react/react-in-jsx-scope": 0,
+    "linebreak-style": ["error", "unix"],
+    "semi": ["error", "never"],
+    "prettier/prettier": [
+      "error",
+      { "endOfLine": "auto", "printWidth": 100 },
+      { "usePrettierrc": true }
+    ],
+    "tailwindcss/no-custom-classname": 0
+  },
+  "ignorePatterns": [
+    "tailwind.config.js",
+    "next.config.js",
+    "postcss.config.js",
+    "next-seo.config.js"
+  ]
+}
